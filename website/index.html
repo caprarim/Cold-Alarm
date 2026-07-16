@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cold Alarm — the alarm that actually gets you up</title>
+  <meta name="description" content="Cold Alarm is an Android alarm clock that won't stop ringing until you get up: solve hard math, photograph your made bed, or do push-ups on camera." />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: radial-gradient(1200px 800px at 50% -10%, #12233f 0%, #060a14 55%, #04060c 100%);
+      color: #eef4fb;
+      font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    main {
+      width: 100%;
+      max-width: 760px;
+      padding: 64px 24px 40px;
+      text-align: center;
+      flex: 1;
+    }
+    .logo { width: 132px; height: 132px; border-radius: 32px; box-shadow: 0 18px 60px rgba(47,155,239,0.35); }
+    h1 { font-size: 44px; font-weight: 300; margin-top: 28px; letter-spacing: 0.5px; }
+    h1 b { font-weight: 700; color: #6cc9ff; }
+    .tagline { color: #9db4cc; font-size: 17px; margin-top: 12px; line-height: 1.6; }
+    .cta {
+      display: inline-flex; align-items: center; gap: 12px;
+      margin-top: 36px;
+      background: linear-gradient(180deg, #2f9bef, #1573c4);
+      color: #fff; text-decoration: none;
+      font-size: 18px; font-weight: 600;
+      padding: 16px 38px; border-radius: 32px;
+      box-shadow: 0 10px 34px rgba(47,155,239,0.4);
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .cta:hover { transform: translateY(-2px); box-shadow: 0 14px 40px rgba(47,155,239,0.55); }
+    .cta svg { width: 22px; height: 22px; }
+    .meta { color: #6b7f95; font-size: 13px; margin-top: 14px; }
+    .features {
+      margin-top: 64px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      text-align: left;
+    }
+    .card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(108,201,255,0.14);
+      border-radius: 18px;
+      padding: 20px;
+    }
+    .card .emoji { font-size: 26px; }
+    .card h3 { font-size: 15px; margin: 10px 0 6px; color: #cfe6f9; }
+    .card p { font-size: 13px; color: #8fa4ba; line-height: 1.55; }
+    .install {
+      margin-top: 56px;
+      text-align: left;
+      background: rgba(255,255,255,0.03);
+      border-radius: 18px;
+      padding: 22px 26px;
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .install h2 { font-size: 16px; color: #cfe6f9; font-weight: 600; }
+    .install ol { margin: 12px 0 0 18px; color: #8fa4ba; font-size: 14px; line-height: 1.9; }
+    footer { color: #52657a; font-size: 12px; padding: 26px; }
+    @media (max-width: 520px) { h1 { font-size: 34px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="logo" src="/logo.png" alt="Cold Alarm logo" />
+    <h1>Cold <b>Alarm</b></h1>
+    <p class="tagline">
+      The Android alarm that refuses to shut up until you're actually out of bed.<br />
+      Solve hard math. Photograph your made bed. Do push-ups on camera.
+    </p>
+
+    <a class="cta" href="/ColdAlarm.apk" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+      </svg>
+      Download for Android (.apk)
+    </a>
+    <p class="meta" id="apk-meta">Android 7.0+ · free</p>
+
+    <div class="features">
+      <div class="card"><span class="emoji">🧮</span><h3>Hard math mission</h3><p>Two-digit multiplication with three-digit sums. No half-asleep autopilot — you have to think.</p></div>
+      <div class="card"><span class="emoji">🛏️</span><h3>Bed photo mission</h3><p>Register a photo of your made bed. The alarm stops only when today's photo matches it.</p></div>
+      <div class="card"><span class="emoji">💪</span><h3>Push-up mission</h3><p>The front camera watches your form with on-device pose detection and counts every rep.</p></div>
+      <div class="card"><span class="emoji">🔒</span><h3>Strict mode</h3><p>Volume locked, no snooze, no dismiss button. Survives reboots and app swipes.</p></div>
+      <div class="card"><span class="emoji">⏰</span><h3>Full clock app</h3><p>Repeat schedules, gradual volume, snooze control, world clock, stopwatch and timer.</p></div>
+      <div class="card"><span class="emoji">📴</span><h3>Works offline</h3><p>Everything — including pose detection — runs on your phone. No account, no servers.</p></div>
+    </div>
+
+    <div class="install">
+      <h2>Installing the APK</h2>
+      <ol>
+        <li>Download <b>ColdAlarm.apk</b> with the button above.</li>
+        <li>Open the file. Android will ask you to allow installs from your browser — allow it.</li>
+        <li>Open Cold Alarm, allow notifications and camera, and set your first alarm.</li>
+      </ol>
+    </div>
+  </main>
+  <footer>Cold Alarm · built with React Native + Expo · ML Kit pose detection runs on-device</footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Cold Alarm",
+    "slug": "cold-alarm",
+    "scheme": "coldalarm",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#000000",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.coldalarm.app"
+    },
+    "android": {
+      "package": "com.coldalarm.app",
+      "newArchEnabled": false,
+      "adaptiveIcon": {
+        "backgroundColor": "#0b1220",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png"
+      }
+    },
+    "splash": {
+      "backgroundColor": "#000000",
+      "image": "./assets/splash-icon.png"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-asset",
+      "expo-font"
+    ]
+  }
+}
