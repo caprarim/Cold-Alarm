@@ -97,6 +97,13 @@ function AppContent() {
         alarm = null;
       }
       if (!alarm) return;
+      // Mission config (counts, ref photo path) travels through native inside
+      // the opaque missionData blob — flatten it back onto the alarm object.
+      if (typeof alarm.missionData === 'string') {
+        try {
+          alarm = { ...alarm, ...JSON.parse(alarm.missionData) };
+        } catch {}
+      }
       const current = navigationRef.getCurrentRoute()?.name;
       if (RING_ROUTES.has(current)) return; // already showing it
       navigationRef.dispatch(

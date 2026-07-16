@@ -28,3 +28,6 @@ mobile/builds/
 # OS
 .DS_Store
 Thumbs.db
+
+# APK is deployed via Vercel, not tracked in git
+website/ColdAlarm.apk

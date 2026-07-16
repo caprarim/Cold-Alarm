@@ -55,6 +55,11 @@ function toNativeSpec(alarm) {
     snoozeLimit: alarm.snooze?.enabled ? alarm.snooze.repeat : 0,
     snoozeCount: 0,
     missionType: alarm.mission?.type || 'none',
+    missionData: JSON.stringify({
+      mathCount: alarm.mission?.mathCount ?? 3,
+      pushupCount: alarm.mission?.pushupCount ?? 10,
+      refPhoto: alarm.mission?.refPhoto ?? null,
+    }),
     strict: !!alarm.strict,
     repeatDays: alarm.repeatDays || [],
     timeoutMinutes: 5,

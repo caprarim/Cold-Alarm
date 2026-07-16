@@ -22,6 +22,7 @@ data class AlarmSpec(
   var snoozeLimit: Int,       // -1 unlimited, 0 disabled
   var snoozeCount: Int,
   var missionType: String,    // "none" | "math" | "photo" | "pushups"
+  var missionData: String,    // opaque JSON blob owned by JS (counts, ref photo path)
   var strict: Boolean,
   var repeatDays: MutableList<Int>, // 0=Sun .. 6=Sat, empty = one-time
   var timeoutMinutes: Int
@@ -46,6 +47,7 @@ data class AlarmSpec(
     put("snoozeLimit", snoozeLimit)
     put("snoozeCount", snoozeCount)
     put("missionType", missionType)
+    put("missionData", missionData)
     put("strict", strict)
     put("repeatDays", JSONArray(repeatDays))
     put("timeoutMinutes", timeoutMinutes)
@@ -72,6 +74,7 @@ data class AlarmSpec(
         snoozeLimit = json.optInt("snoozeLimit", 3),
         snoozeCount = json.optInt("snoozeCount", 0),
         missionType = json.optString("missionType", "none"),
+        missionData = json.optString("missionData", "{}"),
         strict = json.optBoolean("strict", false),
         repeatDays = days,
         timeoutMinutes = json.optInt("timeoutMinutes", 5)
